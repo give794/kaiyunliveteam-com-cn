@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://give794.github.io/kaiyunliveteam-com-cn/sitemap.xml
